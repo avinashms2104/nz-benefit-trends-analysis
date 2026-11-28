@@ -1,0 +1,31 @@
+quarter_end,benefit_type,2016-09,2021-09,2026-09,table,benefit,characteristic,category
+2016-09-30,Jobseeker Support,122284.0,122286.0,,by_type,,,
+2016-09-30,Other Main Benefits,3962.0,3963.0,,by_type,,,
+2016-09-30,Sole Parent Support,64372.0,64371.0,,by_type,,,
+2016-09-30,Supported Living Payment,93257.0,93258.0,,by_type,,,
+2016-09-30,Total,283875.0,283875.0,,by_type,,,
+2021-09-30,Jobseeker Support,,193635.0,193635.0,by_type,,,
+2021-09-30,Other Main Benefits,,4638.0,4638.0,by_type,,,
+2021-09-30,Sole Parent Support,,66627.0,66627.0,by_type,,,
+2021-09-30,Supported Living Payment,,94599.0,94599.0,by_type,,,
+2021-09-30,Total,,359493.0,359493.0,by_type,,,
+2021-09-30,,,39750.0,39750.0,by_characteristic,Jobseeker Support,Age group,18-24 years
+2021-09-30,,,62064.0,62061.0,by_characteristic,Jobseeker Support,Age group,25-39 years
+2021-09-30,,,52773.0,52770.0,by_characteristic,Jobseeker Support,Age group,40-54 years
+2021-09-30,,,39051.0,39048.0,by_characteristic,Jobseeker Support,Age group,55-64 years
+2021-09-30,,,81576.0,81576.0,by_characteristic,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability
+2021-09-30,,,112056.0,112056.0,by_characteristic,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready
+2021-09-30,,,121110.0,121110.0,by_characteristic,Jobseeker Support,Continuous duration,More than one year
+2021-09-30,,,72525.0,72522.0,by_characteristic,Jobseeker Support,Continuous duration,One year or less
+2021-09-30,,,86403.0,86403.0,by_characteristic,Jobseeker Support,Gender,Female
+2021-09-30,,,723.0,723.0,by_characteristic,Jobseeker Support,Gender,Gender Diverse
+2021-09-30,,,106509.0,106509.0,by_characteristic,Jobseeker Support,Gender,Male
+2021-09-30,,,58191.0,58191.0,by_characteristic,Main benefits,Age group,18-24 years
+2021-09-30,,,124158.0,124155.0,by_characteristic,Main benefits,Age group,25-39 years
+2021-09-30,,,99891.0,99888.0,by_characteristic,Main benefits,Age group,40-54 years
+2021-09-30,,,77256.0,77256.0,by_characteristic,Main benefits,Age group,55-64 years
+2021-09-30,,,265875.0,265875.0,by_characteristic,Main benefits,Continuous duration,More than one year
+2021-09-30,,,93621.0,93621.0,by_characteristic,Main benefits,Continuous duration,One year or less
+2021-09-30,,,197538.0,197538.0,by_characteristic,Main benefits,Gender,Female
+2021-09-30,,,825.0,825.0,by_characteristic,Main benefits,Gender,Gender Diverse
+2021-09-30,,,161130.0,161130.0,by_characteristic,Main benefits,Gender,Male

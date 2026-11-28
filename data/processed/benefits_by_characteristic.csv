@@ -1,0 +1,795 @@
+quarter_end,benefit,characteristic,category,recipients,release
+2016-09-30,Jobseeker Support,Age group,18-24 years,24468,2021-09
+2016-09-30,Jobseeker Support,Age group,25-39 years,33618,2021-09
+2016-09-30,Jobseeker Support,Age group,40-54 years,38013,2021-09
+2016-09-30,Jobseeker Support,Age group,55-64 years,26181,2021-09
+2016-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,56169,2021-09
+2016-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,66117,2021-09
+2016-09-30,Jobseeker Support,Continuous duration,More than one year,67167,2021-09
+2016-09-30,Jobseeker Support,Continuous duration,One year or less,55119,2021-09
+2016-09-30,Jobseeker Support,Gender,Female,54042,2021-09
+2016-09-30,Jobseeker Support,Gender,Male,68241,2021-09
+2016-09-30,Main benefits,Age group,18-24 years,45729,2021-09
+2016-09-30,Main benefits,Age group,25-39 years,88815,2021-09
+2016-09-30,Main benefits,Age group,40-54 years,87237,2021-09
+2016-09-30,Main benefits,Age group,55-64 years,62091,2021-09
+2016-09-30,Main benefits,Continuous duration,More than one year,207003,2021-09
+2016-09-30,Main benefits,Continuous duration,One year or less,76872,2021-09
+2016-09-30,Main benefits,Gender,Female,161688,2021-09
+2016-09-30,Main benefits,Gender,Male,122187,2021-09
+2016-12-31,Jobseeker Support,Age group,18-24 years,25305,2021-09
+2016-12-31,Jobseeker Support,Age group,25-39 years,34827,2021-09
+2016-12-31,Jobseeker Support,Age group,40-54 years,38193,2021-09
+2016-12-31,Jobseeker Support,Age group,55-64 years,25989,2021-09
+2016-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,56808,2021-09
+2016-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,67500,2021-09
+2016-12-31,Jobseeker Support,Continuous duration,More than one year,68868,2021-09
+2016-12-31,Jobseeker Support,Continuous duration,One year or less,55443,2021-09
+2016-12-31,Jobseeker Support,Gender,Female,55827,2021-09
+2016-12-31,Jobseeker Support,Gender,Male,68484,2021-09
+2016-12-31,Main benefits,Age group,18-24 years,52098,2021-09
+2016-12-31,Main benefits,Age group,25-39 years,94137,2021-09
+2016-12-31,Main benefits,Age group,40-54 years,88494,2021-09
+2016-12-31,Main benefits,Age group,55-64 years,62286,2021-09
+2016-12-31,Main benefits,Continuous duration,More than one year,209145,2021-09
+2016-12-31,Main benefits,Continuous duration,One year or less,87864,2021-09
+2016-12-31,Main benefits,Gender,Female,170679,2021-09
+2016-12-31,Main benefits,Gender,Male,126333,2021-09
+2017-03-31,Jobseeker Support,Age group,18-24 years,23445,2021-09
+2017-03-31,Jobseeker Support,Age group,25-39 years,33267,2021-09
+2017-03-31,Jobseeker Support,Age group,40-54 years,36870,2021-09
+2017-03-31,Jobseeker Support,Age group,55-64 years,25821,2021-09
+2017-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,55461,2021-09
+2017-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,63945,2021-09
+2017-03-31,Jobseeker Support,Continuous duration,More than one year,67569,2021-09
+2017-03-31,Jobseeker Support,Continuous duration,One year or less,51837,2021-09
+2017-03-31,Jobseeker Support,Gender,Female,54111,2021-09
+2017-03-31,Jobseeker Support,Gender,Male,65295,2021-09
+2017-03-31,Main benefits,Age group,18-24 years,43530,2021-09
+2017-03-31,Main benefits,Age group,25-39 years,87786,2021-09
+2017-03-31,Main benefits,Age group,40-54 years,85011,2021-09
+2017-03-31,Main benefits,Age group,55-64 years,61911,2021-09
+2017-03-31,Main benefits,Continuous duration,More than one year,205128,2021-09
+2017-03-31,Main benefits,Continuous duration,One year or less,73110,2021-09
+2017-03-31,Main benefits,Gender,Female,159951,2021-09
+2017-03-31,Main benefits,Gender,Male,118284,2021-09
+2017-06-30,Jobseeker Support,Age group,18-24 years,22791,2021-09
+2017-06-30,Jobseeker Support,Age group,25-39 years,33573,2021-09
+2017-06-30,Jobseeker Support,Age group,40-54 years,36636,2021-09
+2017-06-30,Jobseeker Support,Age group,55-64 years,25773,2021-09
+2017-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,55749,2021-09
+2017-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,63030,2021-09
+2017-06-30,Jobseeker Support,Continuous duration,More than one year,67476,2021-09
+2017-06-30,Jobseeker Support,Continuous duration,One year or less,51300,2021-09
+2017-06-30,Jobseeker Support,Gender,Female,53862,2021-09
+2017-06-30,Jobseeker Support,Gender,Male,64914,2021-09
+2017-06-30,Main benefits,Age group,18-24 years,42615,2021-09
+2017-06-30,Main benefits,Age group,25-39 years,87483,2021-09
+2017-06-30,Main benefits,Age group,40-54 years,84309,2021-09
+2017-06-30,Main benefits,Age group,55-64 years,61923,2021-09
+2017-06-30,Main benefits,Continuous duration,More than one year,203775,2021-09
+2017-06-30,Main benefits,Continuous duration,One year or less,72558,2021-09
+2017-06-30,Main benefits,Gender,Female,158502,2021-09
+2017-06-30,Main benefits,Gender,Male,117828,2021-09
+2017-09-30,Jobseeker Support,Age group,18-24 years,22878,2021-09
+2017-09-30,Jobseeker Support,Age group,25-39 years,34470,2021-09
+2017-09-30,Jobseeker Support,Age group,40-54 years,37131,2021-09
+2017-09-30,Jobseeker Support,Age group,55-64 years,26247,2021-09
+2017-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,56427,2021-09
+2017-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,64299,2021-09
+2017-09-30,Jobseeker Support,Continuous duration,More than one year,67893,2021-09
+2017-09-30,Jobseeker Support,Continuous duration,One year or less,52836,2021-09
+2017-09-30,Jobseeker Support,Gender,Female,54300,2021-09
+2017-09-30,Jobseeker Support,Gender,Male,66429,2021-09
+2017-09-30,Main benefits,Age group,18-24 years,42372,2021-09
+2017-09-30,Main benefits,Age group,25-39 years,88125,2021-09
+2017-09-30,Main benefits,Age group,40-54 years,84288,2021-09
+2017-09-30,Main benefits,Age group,55-64 years,62439,2021-09
+2017-09-30,Main benefits,Continuous duration,More than one year,202950,2021-09
+2017-09-30,Main benefits,Continuous duration,One year or less,74271,2021-09
+2017-09-30,Main benefits,Gender,Female,157878,2021-09
+2017-09-30,Main benefits,Gender,Male,119343,2021-09
+2017-12-31,Jobseeker Support,Age group,18-24 years,23808,2021-09
+2017-12-31,Jobseeker Support,Age group,25-39 years,35586,2021-09
+2017-12-31,Jobseeker Support,Age group,40-54 years,37305,2021-09
+2017-12-31,Jobseeker Support,Age group,55-64 years,26340,2021-09
+2017-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,57429,2021-09
+2017-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,65613,2021-09
+2017-12-31,Jobseeker Support,Continuous duration,More than one year,69087,2021-09
+2017-12-31,Jobseeker Support,Continuous duration,One year or less,53952,2021-09
+2017-12-31,Jobseeker Support,Gender,Female,56142,2021-09
+2017-12-31,Jobseeker Support,Gender,Male,66897,2021-09
+2017-12-31,Main benefits,Age group,18-24 years,47931,2021-09
+2017-12-31,Main benefits,Age group,25-39 years,93297,2021-09
+2017-12-31,Main benefits,Age group,40-54 years,85659,2021-09
+2017-12-31,Main benefits,Age group,55-64 years,62901,2021-09
+2017-12-31,Main benefits,Continuous duration,More than one year,204717,2021-09
+2017-12-31,Main benefits,Continuous duration,One year or less,85071,2021-09
+2017-12-31,Main benefits,Gender,Female,166761,2021-09
+2017-12-31,Main benefits,Gender,Male,123027,2021-09
+2018-03-31,Jobseeker Support,Age group,18-24 years,22710,2021-09
+2018-03-31,Jobseeker Support,Age group,25-39 years,34143,2021-09
+2018-03-31,Jobseeker Support,Age group,40-54 years,35895,2021-09
+2018-03-31,Jobseeker Support,Age group,55-64 years,26007,2021-09
+2018-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,55707,2021-09
+2018-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,63048,2021-09
+2018-03-31,Jobseeker Support,Continuous duration,More than one year,67203,2021-09
+2018-03-31,Jobseeker Support,Continuous duration,One year or less,51552,2021-09
+2018-03-31,Jobseeker Support,Gender,Female,54492,2021-09
+2018-03-31,Jobseeker Support,Gender,Male,64263,2021-09
+2018-03-31,Main benefits,Age group,18-24 years,41370,2021-09
+2018-03-31,Main benefits,Age group,25-39 years,87483,2021-09
+2018-03-31,Main benefits,Age group,40-54 years,82251,2021-09
+2018-03-31,Main benefits,Age group,55-64 years,62283,2021-09
+2018-03-31,Main benefits,Continuous duration,More than one year,200580,2021-09
+2018-03-31,Main benefits,Continuous duration,One year or less,72807,2021-09
+2018-03-31,Main benefits,Gender,Female,156873,2021-09
+2018-03-31,Main benefits,Gender,Male,116514,2021-09
+2018-06-30,Jobseeker Support,Age group,18-24 years,23268,2021-09
+2018-06-30,Jobseeker Support,Age group,25-39 years,35739,2021-09
+2018-06-30,Jobseeker Support,Age group,40-54 years,36909,2021-09
+2018-06-30,Jobseeker Support,Age group,55-64 years,26598,2021-09
+2018-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,57249,2021-09
+2018-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,65265,2021-09
+2018-06-30,Jobseeker Support,Continuous duration,More than one year,68574,2021-09
+2018-06-30,Jobseeker Support,Continuous duration,One year or less,53940,2021-09
+2018-06-30,Jobseeker Support,Gender,Female,55854,2021-09
+2018-06-30,Jobseeker Support,Gender,Male,66660,2021-09
+2018-06-30,Main benefits,Age group,18-24 years,41916,2021-09
+2018-06-30,Main benefits,Age group,25-39 years,89268,2021-09
+2018-06-30,Main benefits,Age group,40-54 years,83079,2021-09
+2018-06-30,Main benefits,Age group,55-64 years,63150,2021-09
+2018-06-30,Main benefits,Continuous duration,More than one year,201747,2021-09
+2018-06-30,Main benefits,Continuous duration,One year or less,75663,2021-09
+2018-06-30,Main benefits,Gender,Female,158298,2021-09
+2018-06-30,Main benefits,Gender,Male,119109,2021-09
+2018-09-30,Jobseeker Support,Age group,18-24 years,25062,2021-09
+2018-09-30,Jobseeker Support,Age group,25-39 years,38646,2021-09
+2018-09-30,Jobseeker Support,Age group,40-54 years,38577,2021-09
+2018-09-30,Jobseeker Support,Age group,55-64 years,27360,2021-09
+2018-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,58233,2021-09
+2018-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,71409,2021-09
+2018-09-30,Jobseeker Support,Continuous duration,More than one year,70338,2021-09
+2018-09-30,Jobseeker Support,Continuous duration,One year or less,59307,2021-09
+2018-09-30,Jobseeker Support,Gender,Female,57978,2021-09
+2018-09-30,Jobseeker Support,Gender,Male,71664,2021-09
+2018-09-30,Main benefits,Age group,18-24 years,43410,2021-09
+2018-09-30,Main benefits,Age group,25-39 years,92343,2021-09
+2018-09-30,Main benefits,Age group,40-54 years,84711,2021-09
+2018-09-30,Main benefits,Age group,55-64 years,63855,2021-09
+2018-09-30,Main benefits,Continuous duration,More than one year,203262,2021-09
+2018-09-30,Main benefits,Continuous duration,One year or less,81054,2021-09
+2018-09-30,Main benefits,Gender,Female,160140,2021-09
+2018-09-30,Main benefits,Gender,Male,124173,2021-09
+2018-12-31,Jobseeker Support,Age group,18-24 years,26406,2021-09
+2018-12-31,Jobseeker Support,Age group,25-39 years,40755,2021-09
+2018-12-31,Jobseeker Support,Age group,40-54 years,39249,2021-09
+2018-12-31,Jobseeker Support,Age group,55-64 years,27642,2021-09
+2018-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,59940,2021-09
+2018-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,74106,2021-09
+2018-12-31,Jobseeker Support,Continuous duration,More than one year,73842,2021-09
+2018-12-31,Jobseeker Support,Continuous duration,One year or less,60207,2021-09
+2018-12-31,Jobseeker Support,Gender,Female,60381,2021-09
+2018-12-31,Jobseeker Support,Gender,Male,73665,2021-09
+2018-12-31,Main benefits,Age group,18-24 years,49272,2021-09
+2018-12-31,Main benefits,Age group,25-39 years,98865,2021-09
+2018-12-31,Main benefits,Age group,40-54 years,86652,2021-09
+2018-12-31,Main benefits,Age group,55-64 years,64557,2021-09
+2018-12-31,Main benefits,Continuous duration,More than one year,208083,2021-09
+2018-12-31,Main benefits,Continuous duration,One year or less,91263,2021-09
+2018-12-31,Main benefits,Gender,Female,169740,2021-09
+2018-12-31,Main benefits,Gender,Male,129606,2021-09
+2019-03-31,Jobseeker Support,Age group,18-24 years,25824,2021-09
+2019-03-31,Jobseeker Support,Age group,25-39 years,39861,2021-09
+2019-03-31,Jobseeker Support,Age group,40-54 years,38541,2021-09
+2019-03-31,Jobseeker Support,Age group,55-64 years,27495,2021-09
+2019-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,59535,2021-09
+2019-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,72183,2021-09
+2019-03-31,Jobseeker Support,Continuous duration,More than one year,73770,2021-09
+2019-03-31,Jobseeker Support,Continuous duration,One year or less,57954,2021-09
+2019-03-31,Jobseeker Support,Gender,Female,59271,2021-09
+2019-03-31,Jobseeker Support,Gender,Male,72450,2021-09
+2019-03-31,Main benefits,Age group,18-24 years,43884,2021-09
+2019-03-31,Main benefits,Age group,25-39 years,94029,2021-09
+2019-03-31,Main benefits,Age group,40-54 years,84366,2021-09
+2019-03-31,Main benefits,Age group,55-64 years,64170,2021-09
+2019-03-31,Main benefits,Continuous duration,More than one year,207501,2021-09
+2019-03-31,Main benefits,Continuous duration,One year or less,78945,2021-09
+2019-03-31,Main benefits,Gender,Female,161391,2021-09
+2019-03-31,Main benefits,Gender,Male,125058,2021-09
+2019-06-30,Jobseeker Support,Age group,18-24 years,27126,2021-09
+2019-06-30,Jobseeker Support,Age group,25-39 years,41367,2021-09
+2019-06-30,Jobseeker Support,Age group,40-54 years,39636,2021-09
+2019-06-30,Jobseeker Support,Age group,55-64 years,28104,2021-09
+2019-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,60909,2021-09
+2019-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,75324,2021-09
+2019-06-30,Jobseeker Support,Continuous duration,More than one year,75909,2021-09
+2019-06-30,Jobseeker Support,Continuous duration,One year or less,60324,2021-09
+2019-06-30,Jobseeker Support,Gender,Female,61143,2021-09
+2019-06-30,Jobseeker Support,Gender,Male,75087,2021-09
+2019-06-30,Main benefits,Age group,18-24 years,45201,2021-09
+2019-06-30,Main benefits,Age group,25-39 years,96225,2021-09
+2019-06-30,Main benefits,Age group,40-54 years,85587,2021-09
+2019-06-30,Main benefits,Age group,55-64 years,64956,2021-09
+2019-06-30,Main benefits,Continuous duration,More than one year,210171,2021-09
+2019-06-30,Main benefits,Continuous duration,One year or less,81801,2021-09
+2019-06-30,Main benefits,Gender,Female,164004,2021-09
+2019-06-30,Main benefits,Gender,Male,127965,2021-09
+2019-09-30,Jobseeker Support,Age group,18-24 years,28527,2021-09
+2019-09-30,Jobseeker Support,Age group,25-39 years,44172,2021-09
+2019-09-30,Jobseeker Support,Age group,40-54 years,41355,2021-09
+2019-09-30,Jobseeker Support,Age group,55-64 years,28878,2021-09
+2019-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,62328,2021-09
+2019-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,80601,2021-09
+2019-09-30,Jobseeker Support,Continuous duration,More than one year,78954,2021-09
+2019-09-30,Jobseeker Support,Continuous duration,One year or less,63978,2021-09
+2019-09-30,Jobseeker Support,Gender,Female,63171,2021-09
+2019-09-30,Jobseeker Support,Gender,Male,79761,2021-09
+2019-09-30,Main benefits,Age group,18-24 years,46521,2021-09
+2019-09-30,Main benefits,Age group,25-39 years,99636,2021-09
+2019-09-30,Main benefits,Age group,40-54 years,87357,2021-09
+2019-09-30,Main benefits,Age group,55-64 years,65958,2021-09
+2019-09-30,Main benefits,Continuous duration,More than one year,213786,2021-09
+2019-09-30,Main benefits,Continuous duration,One year or less,85686,2021-09
+2019-09-30,Main benefits,Gender,Female,166512,2021-09
+2019-09-30,Main benefits,Gender,Male,132960,2021-09
+2019-12-31,Jobseeker Support,Age group,18-24 years,29919,2021-09
+2019-12-31,Jobseeker Support,Age group,25-39 years,46245,2021-09
+2019-12-31,Jobseeker Support,Age group,40-54 years,42036,2021-09
+2019-12-31,Jobseeker Support,Age group,55-64 years,29265,2021-09
+2019-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,64362,2021-09
+2019-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,83103,2021-09
+2019-12-31,Jobseeker Support,Continuous duration,More than one year,82317,2021-09
+2019-12-31,Jobseeker Support,Continuous duration,One year or less,65145,2021-09
+2019-12-31,Jobseeker Support,Gender,Female,65562,2021-09
+2019-12-31,Jobseeker Support,Gender,Gender Diverse,21,2021-09
+2019-12-31,Jobseeker Support,Gender,Male,81882,2021-09
+2019-12-31,Main benefits,Age group,18-24 years,52191,2021-09
+2019-12-31,Main benefits,Age group,25-39 years,106098,2021-09
+2019-12-31,Main benefits,Age group,40-54 years,89265,2021-09
+2019-12-31,Main benefits,Age group,55-64 years,66852,2021-09
+2019-12-31,Main benefits,Continuous duration,More than one year,218619,2021-09
+2019-12-31,Main benefits,Continuous duration,One year or less,95787,2021-09
+2019-12-31,Main benefits,Gender,Female,176112,2021-09
+2019-12-31,Main benefits,Gender,Gender Diverse,27,2021-09
+2019-12-31,Main benefits,Gender,Male,138267,2021-09
+2020-03-31,Jobseeker Support,Age group,18-24 years,31290,2021-09
+2020-03-31,Jobseeker Support,Age group,25-39 years,47718,2021-09
+2020-03-31,Jobseeker Support,Age group,40-54 years,42858,2021-09
+2020-03-31,Jobseeker Support,Age group,55-64 years,29880,2021-09
+2020-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,62913,2021-09
+2020-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,88830,2021-09
+2020-03-31,Jobseeker Support,Continuous duration,More than one year,83952,2021-09
+2020-03-31,Jobseeker Support,Continuous duration,One year or less,67794,2021-09
+2020-03-31,Jobseeker Support,Gender,Female,67344,2021-09
+2020-03-31,Jobseeker Support,Gender,Gender Diverse,84,2021-09
+2020-03-31,Jobseeker Support,Gender,Male,84315,2021-09
+2020-03-31,Main benefits,Age group,18-24 years,49293,2021-09
+2020-03-31,Main benefits,Age group,25-39 years,104472,2021-09
+2020-03-31,Main benefits,Age group,40-54 years,88881,2021-09
+2020-03-31,Main benefits,Age group,55-64 years,67347,2021-09
+2020-03-31,Main benefits,Continuous duration,More than one year,220275,2021-09
+2020-03-31,Main benefits,Continuous duration,One year or less,89721,2021-09
+2020-03-31,Main benefits,Gender,Female,172023,2021-09
+2020-03-31,Main benefits,Gender,Gender Diverse,93,2021-09
+2020-03-31,Main benefits,Gender,Male,137880,2021-09
+2020-06-30,Jobseeker Support,Age group,18-24 years,44931,2021-09
+2020-06-30,Jobseeker Support,Age group,25-39 years,61563,2021-09
+2020-06-30,Jobseeker Support,Age group,40-54 years,49914,2021-09
+2020-06-30,Jobseeker Support,Age group,55-64 years,34047,2021-09
+2020-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,66489,2021-09
+2020-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,123966,2021-09
+2020-06-30,Jobseeker Support,Continuous duration,More than one year,93456,2021-09
+2020-06-30,Jobseeker Support,Continuous duration,One year or less,97002,2021-09
+2020-06-30,Jobseeker Support,Gender,Female,83391,2021-09
+2020-06-30,Jobseeker Support,Gender,Gender Diverse,231,2021-09
+2020-06-30,Jobseeker Support,Gender,Male,106833,2021-09
+2020-06-30,Main benefits,Age group,18-24 years,63513,2021-09
+2020-06-30,Main benefits,Age group,25-39 years,121032,2021-09
+2020-06-30,Main benefits,Age group,40-54 years,97050,2021-09
+2020-06-30,Main benefits,Age group,55-64 years,71847,2021-09
+2020-06-30,Main benefits,Continuous duration,More than one year,232467,2021-09
+2020-06-30,Main benefits,Continuous duration,One year or less,120975,2021-09
+2020-06-30,Main benefits,Gender,Female,191655,2021-09
+2020-06-30,Main benefits,Gender,Gender Diverse,258,2021-09
+2020-06-30,Main benefits,Gender,Male,161526,2021-09
+2020-09-30,Jobseeker Support,Age group,18-24 years,47445,2021-09
+2020-09-30,Jobseeker Support,Age group,25-39 years,65976,2021-09
+2020-09-30,Jobseeker Support,Age group,40-54 years,53631,2021-09
+2020-09-30,Jobseeker Support,Age group,55-64 years,37065,2021-09
+2020-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,71280,2021-09
+2020-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,132837,2021-09
+2020-09-30,Jobseeker Support,Continuous duration,More than one year,102084,2021-09
+2020-09-30,Jobseeker Support,Continuous duration,One year or less,102030,2021-09
+2020-09-30,Jobseeker Support,Gender,Female,88368,2021-09
+2020-09-30,Jobseeker Support,Gender,Gender Diverse,345,2021-09
+2020-09-30,Jobseeker Support,Gender,Male,115401,2021-09
+2020-09-30,Main benefits,Age group,18-24 years,66285,2021-09
+2020-09-30,Main benefits,Age group,25-39 years,126837,2021-09
+2020-09-30,Main benefits,Age group,40-54 years,101235,2021-09
+2020-09-30,Main benefits,Age group,55-64 years,74940,2021-09
+2020-09-30,Main benefits,Continuous duration,More than one year,242652,2021-09
+2020-09-30,Main benefits,Continuous duration,One year or less,126645,2021-09
+2020-09-30,Main benefits,Gender,Female,198534,2021-09
+2020-09-30,Main benefits,Gender,Gender Diverse,384,2021-09
+2020-09-30,Main benefits,Gender,Male,170382,2021-09
+2020-12-31,Jobseeker Support,Age group,18-24 years,49353,2021-09
+2020-12-31,Jobseeker Support,Age group,25-39 years,69012,2021-09
+2020-12-31,Jobseeker Support,Age group,40-54 years,55488,2021-09
+2020-12-31,Jobseeker Support,Age group,55-64 years,38613,2021-09
+2020-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,77637,2021-09
+2020-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,134832,2021-09
+2020-12-31,Jobseeker Support,Continuous duration,More than one year,110907,2021-09
+2020-12-31,Jobseeker Support,Continuous duration,One year or less,101562,2021-09
+2020-12-31,Jobseeker Support,Gender,Female,92964,2021-09
+2020-12-31,Jobseeker Support,Gender,Gender Diverse,462,2021-09
+2020-12-31,Jobseeker Support,Gender,Male,119040,2021-09
+2020-12-31,Main benefits,Age group,18-24 years,73812,2021-09
+2020-12-31,Main benefits,Age group,25-39 years,134682,2021-09
+2020-12-31,Main benefits,Age group,40-54 years,104220,2021-09
+2020-12-31,Main benefits,Age group,55-64 years,76785,2021-09
+2020-12-31,Main benefits,Continuous duration,More than one year,253425,2021-09
+2020-12-31,Main benefits,Continuous duration,One year or less,136074,2021-09
+2020-12-31,Main benefits,Gender,Female,211287,2021-09
+2020-12-31,Main benefits,Gender,Gender Diverse,576,2021-09
+2020-12-31,Main benefits,Gender,Male,177639,2021-09
+2021-03-31,Jobseeker Support,Age group,18-24 years,44409,2021-09
+2021-03-31,Jobseeker Support,Age group,25-39 years,64728,2021-09
+2021-03-31,Jobseeker Support,Age group,40-54 years,53904,2021-09
+2021-03-31,Jobseeker Support,Age group,55-64 years,38262,2021-09
+2021-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,78432,2021-09
+2021-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,122871,2021-09
+2021-03-31,Jobseeker Support,Continuous duration,More than one year,119073,2021-09
+2021-03-31,Jobseeker Support,Continuous duration,One year or less,82230,2021-09
+2021-03-31,Jobseeker Support,Gender,Female,88380,2021-09
+2021-03-31,Jobseeker Support,Gender,Gender Diverse,540,2021-09
+2021-03-31,Jobseeker Support,Gender,Male,112380,2021-09
+2021-03-31,Main benefits,Age group,18-24 years,62472,2021-09
+2021-03-31,Main benefits,Age group,25-39 years,126177,2021-09
+2021-03-31,Main benefits,Age group,40-54 years,101172,2021-09
+2021-03-31,Main benefits,Age group,55-64 years,76113,2021-09
+2021-03-31,Main benefits,Continuous duration,More than one year,262752,2021-09
+2021-03-31,Main benefits,Continuous duration,One year or less,103185,2021-09
+2021-03-31,Main benefits,Gender,Female,198687,2021-09
+2021-03-31,Main benefits,Gender,Gender Diverse,597,2021-09
+2021-03-31,Main benefits,Gender,Male,166650,2021-09
+2021-06-30,Jobseeker Support,Age group,18-24 years,39555,2021-09
+2021-06-30,Jobseeker Support,Age group,25-39 years,60561,2021-09
+2021-06-30,Jobseeker Support,Age group,40-54 years,52032,2021-09
+2021-06-30,Jobseeker Support,Age group,55-64 years,38112,2021-09
+2021-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,79467,2021-09
+2021-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,110790,2021-09
+2021-06-30,Jobseeker Support,Continuous duration,More than one year,118767,2021-09
+2021-06-30,Jobseeker Support,Continuous duration,One year or less,71493,2021-09
+2021-06-30,Jobseeker Support,Gender,Female,84882,2021-09
+2021-06-30,Jobseeker Support,Gender,Gender Diverse,618,2021-09
+2021-06-30,Jobseeker Support,Gender,Male,104757,2021-09
+2021-06-30,Main benefits,Age group,18-24 years,57666,2021-09
+2021-06-30,Main benefits,Age group,25-39 years,121824,2021-09
+2021-06-30,Main benefits,Age group,40-54 years,99060,2021-09
+2021-06-30,Main benefits,Age group,55-64 years,76197,2021-09
+2021-06-30,Main benefits,Continuous duration,More than one year,262626,2021-09
+2021-06-30,Main benefits,Continuous duration,One year or less,92121,2021-09
+2021-06-30,Main benefits,Gender,Female,195036,2021-09
+2021-06-30,Main benefits,Gender,Gender Diverse,705,2021-09
+2021-06-30,Main benefits,Gender,Male,159006,2021-09
+2021-09-30,Jobseeker Support,Age group,18-24 years,39750,2026-09
+2021-09-30,Jobseeker Support,Age group,25-39 years,62061,2026-09
+2021-09-30,Jobseeker Support,Age group,40-54 years,52770,2026-09
+2021-09-30,Jobseeker Support,Age group,55-64 years,39048,2026-09
+2021-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,81576,2026-09
+2021-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,112056,2026-09
+2021-09-30,Jobseeker Support,Continuous duration,More than one year,121110,2026-09
+2021-09-30,Jobseeker Support,Continuous duration,One year or less,72522,2026-09
+2021-09-30,Jobseeker Support,Gender,Female,86403,2026-09
+2021-09-30,Jobseeker Support,Gender,Gender Diverse,723,2026-09
+2021-09-30,Jobseeker Support,Gender,Male,106509,2026-09
+2021-09-30,Main benefits,Age group,18-24 years,58191,2026-09
+2021-09-30,Main benefits,Age group,25-39 years,124155,2026-09
+2021-09-30,Main benefits,Age group,40-54 years,99888,2026-09
+2021-09-30,Main benefits,Age group,55-64 years,77256,2026-09
+2021-09-30,Main benefits,Continuous duration,More than one year,265875,2026-09
+2021-09-30,Main benefits,Continuous duration,One year or less,93621,2026-09
+2021-09-30,Main benefits,Gender,Female,197538,2026-09
+2021-09-30,Main benefits,Gender,Gender Diverse,825,2026-09
+2021-09-30,Main benefits,Gender,Male,161130,2026-09
+2021-12-31,Jobseeker Support,Age group,18-24 years,39627,2026-09
+2021-12-31,Jobseeker Support,Age group,25-39 years,58566,2026-09
+2021-12-31,Jobseeker Support,Age group,40-54 years,51006,2026-09
+2021-12-31,Jobseeker Support,Age group,55-64 years,38793,2026-09
+2021-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,81627,2026-09
+2021-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,106362,2026-09
+2021-12-31,Jobseeker Support,Continuous duration,More than one year,116634,2026-09
+2021-12-31,Jobseeker Support,Continuous duration,One year or less,71358,2026-09
+2021-12-31,Jobseeker Support,Gender,Female,82857,2026-09
+2021-12-31,Jobseeker Support,Gender,Gender Diverse,873,2026-09
+2021-12-31,Jobseeker Support,Gender,Male,104259,2026-09
+2021-12-31,Main benefits,Age group,18-24 years,63387,2026-09
+2021-12-31,Main benefits,Age group,25-39 years,128046,2026-09
+2021-12-31,Main benefits,Age group,40-54 years,99654,2026-09
+2021-12-31,Main benefits,Age group,55-64 years,77085,2026-09
+2021-12-31,Main benefits,Continuous duration,More than one year,266736,2026-09
+2021-12-31,Main benefits,Continuous duration,One year or less,101439,2026-09
+2021-12-31,Main benefits,Gender,Female,205371,2026-09
+2021-12-31,Main benefits,Gender,Gender Diverse,1089,2026-09
+2021-12-31,Main benefits,Gender,Male,161715,2026-09
+2022-03-31,Jobseeker Support,Age group,18-24 years,36222,2026-09
+2022-03-31,Jobseeker Support,Age group,25-39 years,55008,2026-09
+2022-03-31,Jobseeker Support,Age group,40-54 years,48804,2026-09
+2022-03-31,Jobseeker Support,Age group,55-64 years,37608,2026-09
+2022-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,76791,2026-09
+2022-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,100854,2026-09
+2022-03-31,Jobseeker Support,Continuous duration,More than one year,110592,2026-09
+2022-03-31,Jobseeker Support,Continuous duration,One year or less,67050,2026-09
+2022-03-31,Jobseeker Support,Gender,Female,78534,2026-09
+2022-03-31,Jobseeker Support,Gender,Gender Diverse,879,2026-09
+2022-03-31,Jobseeker Support,Gender,Male,98229,2026-09
+2022-03-31,Main benefits,Age group,18-24 years,54696,2026-09
+2022-03-31,Main benefits,Age group,25-39 years,120726,2026-09
+2022-03-31,Main benefits,Age group,40-54 years,96702,2026-09
+2022-03-31,Main benefits,Age group,55-64 years,76212,2026-09
+2022-03-31,Main benefits,Continuous duration,More than one year,260460,2026-09
+2022-03-31,Main benefits,Continuous duration,One year or less,87876,2026-09
+2022-03-31,Main benefits,Gender,Female,194685,2026-09
+2022-03-31,Main benefits,Gender,Gender Diverse,1026,2026-09
+2022-03-31,Main benefits,Gender,Male,152628,2026-09
+2022-06-30,Jobseeker Support,Age group,18-24 years,34083,2026-09
+2022-06-30,Jobseeker Support,Age group,25-39 years,52845,2026-09
+2022-06-30,Jobseeker Support,Age group,40-54 years,47436,2026-09
+2022-06-30,Jobseeker Support,Age group,55-64 years,36396,2026-09
+2022-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,70674,2026-09
+2022-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,100086,2026-09
+2022-06-30,Jobseeker Support,Continuous duration,More than one year,104985,2026-09
+2022-06-30,Jobseeker Support,Continuous duration,One year or less,65775,2026-09
+2022-06-30,Jobseeker Support,Gender,Female,75786,2026-09
+2022-06-30,Jobseeker Support,Gender,Gender Diverse,936,2026-09
+2022-06-30,Jobseeker Support,Gender,Male,94038,2026-09
+2022-06-30,Main benefits,Age group,18-24 years,52803,2026-09
+2022-06-30,Main benefits,Age group,25-39 years,119367,2026-09
+2022-06-30,Main benefits,Age group,40-54 years,95946,2026-09
+2022-06-30,Main benefits,Age group,55-64 years,76506,2026-09
+2022-06-30,Main benefits,Continuous duration,More than one year,257490,2026-09
+2022-06-30,Main benefits,Continuous duration,One year or less,87132,2026-09
+2022-06-30,Main benefits,Gender,Female,193788,2026-09
+2022-06-30,Main benefits,Gender,Gender Diverse,1104,2026-09
+2022-06-30,Main benefits,Gender,Male,149733,2026-09
+2022-09-30,Jobseeker Support,Age group,18-24 years,32874,2026-09
+2022-09-30,Jobseeker Support,Age group,25-39 years,53040,2026-09
+2022-09-30,Jobseeker Support,Age group,40-54 years,47520,2026-09
+2022-09-30,Jobseeker Support,Age group,55-64 years,36603,2026-09
+2022-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,71103,2026-09
+2022-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,98934,2026-09
+2022-09-30,Jobseeker Support,Continuous duration,More than one year,103584,2026-09
+2022-09-30,Jobseeker Support,Continuous duration,One year or less,66456,2026-09
+2022-09-30,Jobseeker Support,Gender,Female,74625,2026-09
+2022-09-30,Jobseeker Support,Gender,Gender Diverse,1014,2026-09
+2022-09-30,Jobseeker Support,Gender,Male,94401,2026-09
+2022-09-30,Main benefits,Age group,18-24 years,51729,2026-09
+2022-09-30,Main benefits,Age group,25-39 years,120192,2026-09
+2022-09-30,Main benefits,Age group,40-54 years,96366,2026-09
+2022-09-30,Main benefits,Age group,55-64 years,77475,2026-09
+2022-09-30,Main benefits,Continuous duration,More than one year,257079,2026-09
+2022-09-30,Main benefits,Continuous duration,One year or less,88686,2026-09
+2022-09-30,Main benefits,Gender,Female,193695,2026-09
+2022-09-30,Main benefits,Gender,Gender Diverse,1215,2026-09
+2022-09-30,Main benefits,Gender,Male,150852,2026-09
+2022-12-31,Jobseeker Support,Age group,18-24 years,33138,2026-09
+2022-12-31,Jobseeker Support,Age group,25-39 years,53586,2026-09
+2022-12-31,Jobseeker Support,Age group,40-54 years,47094,2026-09
+2022-12-31,Jobseeker Support,Age group,55-64 years,36285,2026-09
+2022-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,71337,2026-09
+2022-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,98766,2026-09
+2022-12-31,Jobseeker Support,Continuous duration,More than one year,103035,2026-09
+2022-12-31,Jobseeker Support,Continuous duration,One year or less,67068,2026-09
+2022-12-31,Jobseeker Support,Gender,Female,74523,2026-09
+2022-12-31,Jobseeker Support,Gender,Gender Diverse,1137,2026-09
+2022-12-31,Jobseeker Support,Gender,Male,94440,2026-09
+2022-12-31,Main benefits,Age group,18-24 years,55653,2026-09
+2022-12-31,Main benefits,Age group,25-39 years,123789,2026-09
+2022-12-31,Main benefits,Age group,40-54 years,96693,2026-09
+2022-12-31,Main benefits,Age group,55-64 years,77769,2026-09
+2022-12-31,Main benefits,Continuous duration,More than one year,257865,2026-09
+2022-12-31,Main benefits,Continuous duration,One year or less,96036,2026-09
+2022-12-31,Main benefits,Gender,Female,198963,2026-09
+2022-12-31,Main benefits,Gender,Gender Diverse,1479,2026-09
+2022-12-31,Main benefits,Gender,Male,153462,2026-09
+2023-03-31,Jobseeker Support,Age group,18-24 years,32676,2026-09
+2023-03-31,Jobseeker Support,Age group,25-39 years,53040,2026-09
+2023-03-31,Jobseeker Support,Age group,40-54 years,46683,2026-09
+2023-03-31,Jobseeker Support,Age group,55-64 years,36102,2026-09
+2023-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,71616,2026-09
+2023-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,96885,2026-09
+2023-03-31,Jobseeker Support,Continuous duration,More than one year,101862,2026-09
+2023-03-31,Jobseeker Support,Continuous duration,One year or less,66639,2026-09
+2023-03-31,Jobseeker Support,Gender,Female,73527,2026-09
+2023-03-31,Jobseeker Support,Gender,Gender Diverse,1179,2026-09
+2023-03-31,Jobseeker Support,Gender,Male,93795,2026-09
+2023-03-31,Main benefits,Age group,18-24 years,51522,2026-09
+2023-03-31,Main benefits,Age group,25-39 years,121038,2026-09
+2023-03-31,Main benefits,Age group,40-54 years,95325,2026-09
+2023-03-31,Main benefits,Age group,55-64 years,77529,2026-09
+2023-03-31,Main benefits,Continuous duration,More than one year,256764,2026-09
+2023-03-31,Main benefits,Continuous duration,One year or less,88653,2026-09
+2023-03-31,Main benefits,Gender,Female,193443,2026-09
+2023-03-31,Main benefits,Gender,Gender Diverse,1419,2026-09
+2023-03-31,Main benefits,Gender,Male,150555,2026-09
+2023-06-30,Jobseeker Support,Age group,18-24 years,33720,2026-09
+2023-06-30,Jobseeker Support,Age group,25-39 years,54756,2026-09
+2023-06-30,Jobseeker Support,Age group,40-54 years,47697,2026-09
+2023-06-30,Jobseeker Support,Age group,55-64 years,36957,2026-09
+2023-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,73851,2026-09
+2023-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,99276,2026-09
+2023-06-30,Jobseeker Support,Continuous duration,More than one year,102762,2026-09
+2023-06-30,Jobseeker Support,Continuous duration,One year or less,70365,2026-09
+2023-06-30,Jobseeker Support,Gender,Female,74880,2026-09
+2023-06-30,Jobseeker Support,Gender,Gender Diverse,1269,2026-09
+2023-06-30,Jobseeker Support,Gender,Male,96978,2026-09
+2023-06-30,Main benefits,Age group,18-24 years,52689,2026-09
+2023-06-30,Main benefits,Age group,25-39 years,123765,2026-09
+2023-06-30,Main benefits,Age group,40-54 years,96606,2026-09
+2023-06-30,Main benefits,Age group,55-64 years,78699,2026-09
+2023-06-30,Main benefits,Continuous duration,More than one year,258948,2026-09
+2023-06-30,Main benefits,Continuous duration,One year or less,92814,2026-09
+2023-06-30,Main benefits,Gender,Female,196053,2026-09
+2023-06-30,Main benefits,Gender,Gender Diverse,1539,2026-09
+2023-06-30,Main benefits,Gender,Male,154170,2026-09
+2023-09-30,Jobseeker Support,Age group,18-24 years,36333,2026-09
+2023-09-30,Jobseeker Support,Age group,25-39 years,57549,2026-09
+2023-09-30,Jobseeker Support,Age group,40-54 years,49539,2026-09
+2023-09-30,Jobseeker Support,Age group,55-64 years,38085,2026-09
+2023-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,76902,2026-09
+2023-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,104610,2026-09
+2023-09-30,Jobseeker Support,Continuous duration,More than one year,105009,2026-09
+2023-09-30,Jobseeker Support,Continuous duration,One year or less,76500,2026-09
+2023-09-30,Jobseeker Support,Gender,Female,77550,2026-09
+2023-09-30,Jobseeker Support,Gender,Gender Diverse,1353,2026-09
+2023-09-30,Jobseeker Support,Gender,Male,102606,2026-09
+2023-09-30,Main benefits,Age group,18-24 years,55674,2026-09
+2023-09-30,Main benefits,Age group,25-39 years,127587,2026-09
+2023-09-30,Main benefits,Age group,40-54 years,98682,2026-09
+2023-09-30,Main benefits,Age group,55-64 years,80154,2026-09
+2023-09-30,Main benefits,Continuous duration,More than one year,262188,2026-09
+2023-09-30,Main benefits,Continuous duration,One year or less,99909,2026-09
+2023-09-30,Main benefits,Gender,Female,199935,2026-09
+2023-09-30,Main benefits,Gender,Gender Diverse,1656,2026-09
+2023-09-30,Main benefits,Gender,Male,160503,2026-09
+2023-12-31,Jobseeker Support,Age group,18-24 years,39666,2026-09
+2023-12-31,Jobseeker Support,Age group,25-39 years,60561,2026-09
+2023-12-31,Jobseeker Support,Age group,40-54 years,50889,2026-09
+2023-12-31,Jobseeker Support,Age group,55-64 years,38679,2026-09
+2023-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,80100,2026-09
+2023-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,109698,2026-09
+2023-12-31,Jobseeker Support,Continuous duration,More than one year,108957,2026-09
+2023-12-31,Jobseeker Support,Continuous duration,One year or less,80838,2026-09
+2023-12-31,Jobseeker Support,Gender,Female,81096,2026-09
+2023-12-31,Jobseeker Support,Gender,Gender Diverse,1569,2026-09
+2023-12-31,Jobseeker Support,Gender,Male,107130,2026-09
+2023-12-31,Main benefits,Age group,18-24 years,63369,2026-09
+2023-12-31,Main benefits,Age group,25-39 years,133842,2026-09
+2023-12-31,Main benefits,Age group,40-54 years,100716,2026-09
+2023-12-31,Main benefits,Age group,55-64 years,80784,2026-09
+2023-12-31,Main benefits,Continuous duration,More than one year,267186,2026-09
+2023-12-31,Main benefits,Continuous duration,One year or less,111528,2026-09
+2023-12-31,Main benefits,Gender,Female,209127,2026-09
+2023-12-31,Main benefits,Gender,Gender Diverse,2061,2026-09
+2023-12-31,Main benefits,Gender,Male,167523,2026-09
+2024-03-31,Jobseeker Support,Age group,18-24 years,39558,2026-09
+2024-03-31,Jobseeker Support,Age group,25-39 years,59583,2026-09
+2024-03-31,Jobseeker Support,Age group,40-54 years,50373,2026-09
+2024-03-31,Jobseeker Support,Age group,55-64 years,38472,2026-09
+2024-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,79692,2026-09
+2024-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,108294,2026-09
+2024-03-31,Jobseeker Support,Continuous duration,More than one year,109887,2026-09
+2024-03-31,Jobseeker Support,Continuous duration,One year or less,78102,2026-09
+2024-03-31,Jobseeker Support,Gender,Female,79713,2026-09
+2024-03-31,Jobseeker Support,Gender,Gender Diverse,1527,2026-09
+2024-03-31,Jobseeker Support,Gender,Male,106746,2026-09
+2024-03-31,Main benefits,Age group,18-24 years,59229,2026-09
+2024-03-31,Main benefits,Age group,25-39 years,130680,2026-09
+2024-03-31,Main benefits,Age group,40-54 years,99666,2026-09
+2024-03-31,Main benefits,Age group,55-64 years,80673,2026-09
+2024-03-31,Main benefits,Continuous duration,More than one year,269379,2026-09
+2024-03-31,Main benefits,Continuous duration,One year or less,100872,2026-09
+2024-03-31,Main benefits,Gender,Female,203556,2026-09
+2024-03-31,Main benefits,Gender,Gender Diverse,1893,2026-09
+2024-03-31,Main benefits,Gender,Male,164802,2026-09
+2024-06-30,Jobseeker Support,Age group,18-24 years,42141,2026-09
+2024-06-30,Jobseeker Support,Age group,25-39 years,62127,2026-09
+2024-06-30,Jobseeker Support,Age group,40-54 years,52254,2026-09
+2024-06-30,Jobseeker Support,Age group,55-64 years,39912,2026-09
+2024-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,82506,2026-09
+2024-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,113931,2026-09
+2024-06-30,Jobseeker Support,Continuous duration,More than one year,114099,2026-09
+2024-06-30,Jobseeker Support,Continuous duration,One year or less,82338,2026-09
+2024-06-30,Jobseeker Support,Gender,Female,82416,2026-09
+2024-06-30,Jobseeker Support,Gender,Gender Diverse,1632,2026-09
+2024-06-30,Jobseeker Support,Gender,Male,112386,2026-09
+2024-06-30,Main benefits,Age group,18-24 years,62058,2026-09
+2024-06-30,Main benefits,Age group,25-39 years,134400,2026-09
+2024-06-30,Main benefits,Age group,40-54 years,101922,2026-09
+2024-06-30,Main benefits,Age group,55-64 years,82512,2026-09
+2024-06-30,Main benefits,Continuous duration,More than one year,275589,2026-09
+2024-06-30,Main benefits,Continuous duration,One year or less,105303,2026-09
+2024-06-30,Main benefits,Gender,Female,207579,2026-09
+2024-06-30,Main benefits,Gender,Gender Diverse,2022,2026-09
+2024-06-30,Main benefits,Gender,Male,171285,2026-09
+2024-09-30,Jobseeker Support,Age group,18-24 years,44286,2026-09
+2024-09-30,Jobseeker Support,Age group,25-39 years,64959,2026-09
+2024-09-30,Jobseeker Support,Age group,40-54 years,54021,2026-09
+2024-09-30,Jobseeker Support,Age group,55-64 years,41499,2026-09
+2024-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,87861,2026-09
+2024-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,116904,2026-09
+2024-09-30,Jobseeker Support,Continuous duration,More than one year,119109,2026-09
+2024-09-30,Jobseeker Support,Continuous duration,One year or less,85656,2026-09
+2024-09-30,Jobseeker Support,Gender,Female,84699,2026-09
+2024-09-30,Jobseeker Support,Gender,Gender Diverse,1692,2026-09
+2024-09-30,Jobseeker Support,Gender,Male,118374,2026-09
+2024-09-30,Main benefits,Age group,18-24 years,64338,2026-09
+2024-09-30,Main benefits,Age group,25-39 years,138357,2026-09
+2024-09-30,Main benefits,Age group,40-54 years,104064,2026-09
+2024-09-30,Main benefits,Age group,55-64 years,84465,2026-09
+2024-09-30,Main benefits,Continuous duration,More than one year,282564,2026-09
+2024-09-30,Main benefits,Continuous duration,One year or less,108657,2026-09
+2024-09-30,Main benefits,Gender,Female,211098,2026-09
+2024-09-30,Main benefits,Gender,Gender Diverse,2112,2026-09
+2024-09-30,Main benefits,Gender,Male,178011,2026-09
+2024-12-31,Jobseeker Support,Age group,18-24 years,47451,2026-09
+2024-12-31,Jobseeker Support,Age group,25-39 years,67824,2026-09
+2024-12-31,Jobseeker Support,Age group,40-54 years,55662,2026-09
+2024-12-31,Jobseeker Support,Age group,55-64 years,42384,2026-09
+2024-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,92922,2026-09
+2024-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,120399,2026-09
+2024-12-31,Jobseeker Support,Continuous duration,More than one year,124620,2026-09
+2024-12-31,Jobseeker Support,Continuous duration,One year or less,88701,2026-09
+2024-12-31,Jobseeker Support,Gender,Female,88704,2026-09
+2024-12-31,Jobseeker Support,Gender,Gender Diverse,1896,2026-09
+2024-12-31,Jobseeker Support,Gender,Male,122718,2026-09
+2024-12-31,Main benefits,Age group,18-24 years,72495,2026-09
+2024-12-31,Main benefits,Age group,25-39 years,144804,2026-09
+2024-12-31,Main benefits,Age group,40-54 years,106809,2026-09
+2024-12-31,Main benefits,Age group,55-64 years,85560,2026-09
+2024-12-31,Main benefits,Continuous duration,More than one year,290247,2026-09
+2024-12-31,Main benefits,Continuous duration,One year or less,119418,2026-09
+2024-12-31,Main benefits,Gender,Female,221478,2026-09
+2024-12-31,Main benefits,Gender,Gender Diverse,2538,2026-09
+2024-12-31,Main benefits,Gender,Male,185649,2026-09
+2025-03-31,Jobseeker Support,Age group,18-24 years,46383,2026-09
+2025-03-31,Jobseeker Support,Age group,25-39 years,65817,2026-09
+2025-03-31,Jobseeker Support,Age group,40-54 years,55050,2026-09
+2025-03-31,Jobseeker Support,Age group,55-64 years,42591,2026-09
+2025-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,92412,2026-09
+2025-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,117426,2026-09
+2025-03-31,Jobseeker Support,Continuous duration,More than one year,124947,2026-09
+2025-03-31,Jobseeker Support,Continuous duration,One year or less,84891,2026-09
+2025-03-31,Jobseeker Support,Gender,Female,87009,2026-09
+2025-03-31,Jobseeker Support,Gender,Gender Diverse,1848,2026-09
+2025-03-31,Jobseeker Support,Gender,Male,120981,2026-09
+2025-03-31,Main benefits,Age group,18-24 years,66633,2026-09
+2025-03-31,Main benefits,Age group,25-39 years,140430,2026-09
+2025-03-31,Main benefits,Age group,40-54 years,105555,2026-09
+2025-03-31,Main benefits,Age group,55-64 years,85545,2026-09
+2025-03-31,Main benefits,Continuous duration,More than one year,291429,2026-09
+2025-03-31,Main benefits,Continuous duration,One year or less,106734,2026-09
+2025-03-31,Main benefits,Gender,Female,214941,2026-09
+2025-03-31,Main benefits,Gender,Gender Diverse,2325,2026-09
+2025-03-31,Main benefits,Gender,Male,180894,2026-09
+2025-06-30,Jobseeker Support,Age group,18-24 years,48207,2026-09
+2025-06-30,Jobseeker Support,Age group,25-39 years,67911,2026-09
+2025-06-30,Jobseeker Support,Age group,40-54 years,56466,2026-09
+2025-06-30,Jobseeker Support,Age group,55-64 years,43425,2026-09
+2025-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,95178,2026-09
+2025-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,120831,2026-09
+2025-06-30,Jobseeker Support,Continuous duration,More than one year,128628,2026-09
+2025-06-30,Jobseeker Support,Continuous duration,One year or less,87381,2026-09
+2025-06-30,Jobseeker Support,Gender,Female,89181,2026-09
+2025-06-30,Jobseeker Support,Gender,Gender Diverse,1884,2026-09
+2025-06-30,Jobseeker Support,Gender,Male,124944,2026-09
+2025-06-30,Main benefits,Age group,18-24 years,68523,2026-09
+2025-06-30,Main benefits,Age group,25-39 years,143445,2026-09
+2025-06-30,Main benefits,Age group,40-54 years,107388,2026-09
+2025-06-30,Main benefits,Age group,55-64 years,86775,2026-09
+2025-06-30,Main benefits,Continuous duration,More than one year,296937,2026-09
+2025-06-30,Main benefits,Continuous duration,One year or less,109188,2026-09
+2025-06-30,Main benefits,Gender,Female,218163,2026-09
+2025-06-30,Main benefits,Gender,Gender Diverse,2397,2026-09
+2025-06-30,Main benefits,Gender,Male,185568,2026-09
+2025-09-30,Jobseeker Support,Age group,18-24 years,48105,2026-09
+2025-09-30,Jobseeker Support,Age group,25-39 years,68712,2026-09
+2025-09-30,Jobseeker Support,Age group,40-54 years,57012,2026-09
+2025-09-30,Jobseeker Support,Age group,55-64 years,43989,2026-09
+2025-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,96468,2026-09
+2025-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,121350,2026-09
+2025-09-30,Jobseeker Support,Continuous duration,More than one year,130815,2026-09
+2025-09-30,Jobseeker Support,Continuous duration,One year or less,87006,2026-09
+2025-09-30,Jobseeker Support,Gender,Female,89532,2026-09
+2025-09-30,Jobseeker Support,Gender,Gender Diverse,1932,2026-09
+2025-09-30,Jobseeker Support,Gender,Male,126354,2026-09
+2025-09-30,Main benefits,Age group,18-24 years,68805,2026-09
+2025-09-30,Main benefits,Age group,25-39 years,145140,2026-09
+2025-09-30,Main benefits,Age group,40-54 years,108408,2026-09
+2025-09-30,Main benefits,Age group,55-64 years,87972,2026-09
+2025-09-30,Main benefits,Continuous duration,More than one year,301137,2026-09
+2025-09-30,Main benefits,Continuous duration,One year or less,109191,2026-09
+2025-09-30,Main benefits,Gender,Female,219981,2026-09
+2025-09-30,Main benefits,Gender,Gender Diverse,2490,2026-09
+2025-09-30,Main benefits,Gender,Male,187857,2026-09
+2025-12-31,Jobseeker Support,Age group,18-24 years,50364,2026-09
+2025-12-31,Jobseeker Support,Age group,25-39 years,70914,2026-09
+2025-12-31,Jobseeker Support,Age group,40-54 years,57933,2026-09
+2025-12-31,Jobseeker Support,Age group,55-64 years,44304,2026-09
+2025-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,98637,2026-09
+2025-12-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,124875,2026-09
+2025-12-31,Jobseeker Support,Continuous duration,More than one year,135861,2026-09
+2025-12-31,Jobseeker Support,Continuous duration,One year or less,87654,2026-09
+2025-12-31,Jobseeker Support,Gender,Female,92730,2026-09
+2025-12-31,Jobseeker Support,Gender,Gender Diverse,2106,2026-09
+2025-12-31,Jobseeker Support,Gender,Male,128679,2026-09
+2025-12-31,Main benefits,Age group,18-24 years,76836,2026-09
+2025-12-31,Main benefits,Age group,25-39 years,151326,2026-09
+2025-12-31,Main benefits,Age group,40-54 years,110346,2026-09
+2025-12-31,Main benefits,Age group,55-64 years,88731,2026-09
+2025-12-31,Main benefits,Continuous duration,More than one year,308070,2026-09
+2025-12-31,Main benefits,Continuous duration,One year or less,119166,2026-09
+2025-12-31,Main benefits,Gender,Female,230187,2026-09
+2025-12-31,Main benefits,Gender,Gender Diverse,2952,2026-09
+2025-12-31,Main benefits,Gender,Male,194100,2026-09
+2026-03-31,Jobseeker Support,Age group,18-24 years,47382,2026-09
+2026-03-31,Jobseeker Support,Age group,25-39 years,67464,2026-09
+2026-03-31,Jobseeker Support,Age group,40-54 years,56607,2026-09
+2026-03-31,Jobseeker Support,Age group,55-64 years,43758,2026-09
+2026-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,96852,2026-09
+2026-03-31,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,118359,2026-09
+2026-03-31,Jobseeker Support,Continuous duration,More than one year,134700,2026-09
+2026-03-31,Jobseeker Support,Continuous duration,One year or less,80511,2026-09
+2026-03-31,Jobseeker Support,Gender,Female,89964,2026-09
+2026-03-31,Jobseeker Support,Gender,Gender Diverse,1986,2026-09
+2026-03-31,Jobseeker Support,Gender,Male,123264,2026-09
+2026-03-31,Main benefits,Age group,18-24 years,67914,2026-09
+2026-03-31,Main benefits,Age group,25-39 years,144978,2026-09
+2026-03-31,Main benefits,Age group,40-54 years,108423,2026-09
+2026-03-31,Main benefits,Age group,55-64 years,88257,2026-09
+2026-03-31,Main benefits,Continuous duration,More than one year,308190,2026-09
+2026-03-31,Main benefits,Continuous duration,One year or less,101385,2026-09
+2026-03-31,Main benefits,Gender,Female,221727,2026-09
+2026-03-31,Main benefits,Gender,Gender Diverse,2610,2026-09
+2026-03-31,Main benefits,Gender,Male,185235,2026-09
+2026-06-30,Jobseeker Support,Age group,18-24 years,48045,2026-09
+2026-06-30,Jobseeker Support,Age group,25-39 years,68376,2026-09
+2026-06-30,Jobseeker Support,Age group,40-54 years,57399,2026-09
+2026-06-30,Jobseeker Support,Age group,55-64 years,44661,2026-09
+2026-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,98181,2026-09
+2026-06-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,120300,2026-09
+2026-06-30,Jobseeker Support,Continuous duration,More than one year,136704,2026-09
+2026-06-30,Jobseeker Support,Continuous duration,One year or less,81777,2026-09
+2026-06-30,Jobseeker Support,Gender,Female,91245,2026-09
+2026-06-30,Jobseeker Support,Gender,Gender Diverse,2088,2026-09
+2026-06-30,Jobseeker Support,Gender,Male,125148,2026-09
+2026-06-30,Main benefits,Age group,18-24 years,68598,2026-09
+2026-06-30,Main benefits,Age group,25-39 years,146223,2026-09
+2026-06-30,Main benefits,Age group,40-54 years,109593,2026-09
+2026-06-30,Main benefits,Age group,55-64 years,89277,2026-09
+2026-06-30,Main benefits,Continuous duration,More than one year,311220,2026-09
+2026-06-30,Main benefits,Continuous duration,One year or less,102471,2026-09
+2026-06-30,Main benefits,Gender,Female,223341,2026-09
+2026-06-30,Main benefits,Gender,Gender Diverse,2745,2026-09
+2026-06-30,Main benefits,Gender,Male,187602,2026-09
+2026-09-30,Jobseeker Support,Age group,18-24 years,47889,2026-09
+2026-09-30,Jobseeker Support,Age group,25-39 years,69252,2026-09
+2026-09-30,Jobseeker Support,Age group,40-54 years,57915,2026-09
+2026-09-30,Jobseeker Support,Age group,55-64 years,45558,2026-09
+2026-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Health Condition or Disability,99192,2026-09
+2026-09-30,Jobseeker Support,Benefit subgroup,Jobseeker Support - Work Ready,121416,2026-09
+2026-09-30,Jobseeker Support,Continuous duration,More than one year,138453,2026-09
+2026-09-30,Jobseeker Support,Continuous duration,One year or less,82155,2026-09
+2026-09-30,Jobseeker Support,Gender,Female,91566,2026-09
+2026-09-30,Jobseeker Support,Gender,Gender Diverse,2058,2026-09
+2026-09-30,Jobseeker Support,Gender,Male,126984,2026-09
+2026-09-30,Main benefits,Age group,18-24 years,68877,2026-09
+2026-09-30,Main benefits,Age group,25-39 years,147522,2026-09
+2026-09-30,Main benefits,Age group,40-54 years,110691,2026-09
+2026-09-30,Main benefits,Age group,55-64 years,90282,2026-09
+2026-09-30,Main benefits,Continuous duration,More than one year,313974,2026-09
+2026-09-30,Main benefits,Continuous duration,One year or less,103395,2026-09
+2026-09-30,Main benefits,Gender,Female,224625,2026-09
+2026-09-30,Main benefits,Gender,Gender Diverse,2772,2026-09
+2026-09-30,Main benefits,Gender,Male,189972,2026-09

@@ -1,0 +1,8 @@
+# Stats NZ file is too large for GitHub; download it from stats.govt.nz
+data/raw/*.zip
+
+# Python and Power BI working files
+__pycache__/
+*.pyc
+.pbi/
+*.pbix.bak
